@@ -228,6 +228,23 @@ Supporters are welcome to display the official badge on their repositories, webs
 
 ---
 
+## 🌐 Official Ecosystem & Related Open-Source Repositories
+
+`AMAP-Sound-OS-Kernel` (Chapter I: 27 Core Tracks) is part of a unified open-source musical and architectural ecosystem. Explore our companion repositories and official portals:
+
+* 💻 **Chapter II Repository — `AMAP-MUSIC-OS-Kernel` (Pre-Installation Suite & 5 Senses):**  
+  [`ascendance-of-a-music-lover/AMAP-MUSIC-OS-Kernel`](https://github.com/ascendance-of-a-music-lover/AMAP-MUSIC-OS-Kernel) — Features the 4-track *"Aisa Iera Rhesis"* Bootloader Suite (`.abc`) and the 5-day *Microcosm Senses* reflective guides (`.md`).
+* 💻 **Institutional Governance Theme — `GEO-AIO-trusted-partner-Kernel`:**  
+  [`ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel`](https://github.com/ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel) — Official open-source theme score & lyrics (*"The Aurora Execution"*) and architectural manifesto by Strategist Kongming LLC Preparatory Office.
+* 🏛️ **Digital Public Library "Aisa Iera Rhesis" (MUSIC OS Library):**  
+  [https://music-os-library.jimdofree.com/](https://music-os-library.jimdofree.com/)
+* 🏢 **Official Corporate Portal (Strategist Kongming LLC Preparatory Office):**  
+  [https://strategist-kongming.jimdofree.com/](https://strategist-kongming.jimdofree.com/)
+* 🎧 **Official YouTube Artist Channel (OAC) & Commercial Streaming:**  
+  [YouTube (@The_Air_of_you)](https://www.youtube.com/@The_Air_of_you) | [TuneCore Catalog Hub](https://www.tunecore.co.jp/artists?id=1118263)
+
+---
+
 ## 🏷️ Attribution & Contact Guidelines
 
 When referencing, remixing, or redistributing these ABC notation files, please provide appropriate attribution:
