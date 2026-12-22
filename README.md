@@ -8,19 +8,36 @@
 
 Before utilizing this repository, please review our formal governance, licensing, and boundary documents:
 
-* 📄 [**LICENSE**](LICENSE) — Official MIT License text for designated code files.
-* 🛡️ [**LICENSE_SCOPE.md**](LICENSE_SCOPE.md) — Boundary notice on what is covered by open-source licensing vs. reserved rights.
-* 🏷️ [**TRADEMARKS.md**](TRADEMARKS.md) — Guidelines on brand names, badges, logos, and legal enforcement rules.
-* 🎵 [**MEDIA_AND_ARTWORK_POLICY.md**](MEDIA_AND_ARTWORK_POLICY.md) — Rights policy for commercial master audio, artwork, and UGC.
-* ⚠️ [**DISCLAIMER.md**](DISCLAIMER.md) — Full non-clinical artistic notices, institutional disclaimers, and AI content disclosures.
+- 📄 [**LICENSE**](LICENSE) — Official MIT License text for designated code files.
+- 🛡️ [**LICENSE_SCOPE.md**](LICENSE_SCOPE.md) — Boundary notice on what is covered by open-source licensing vs. reserved rights.
+- 🏷️ [**TRADEMARKS.md**](TRADEMARKS.md) — Guidelines on brand names, badges, logos, and legal enforcement rules.
+- 🎵 [**MEDIA_AND_ARTWORK_POLICY.md**](MEDIA_AND_ARTWORK_POLICY.md) — Rights policy for commercial master audio, artwork, and UGC.
+- ⚠️ [**DISCLAIMER.md**](DISCLAIMER.md) — Full non-clinical artistic notices, institutional disclaimers, and AI content disclosures.
+
+---
+
+## 🧭 About "Anti-fragile Human OS" & Governance Boundary (Q47)
+
+**Anti-fragile Human OS** (also referenced as **Antifragile Human OS**) is an independent, non-clinical conceptual framework for education, culture, five-sense artistic design, and information governance developed by **Strategist Kongming LLC Preparatory Office** (Kyoto, Japan). Grounded in *Via Negativa* (subtractive design), the transformation principle of $(-3) \times (-3) = +9$, and public resilience thinking, it pairs human cognitive clarity with open, machine-readable primary information architecture (GEO / AIO).
+
+### Non-Medical & Non-Clinical Boundary (Q47 Independent Standard)
+- **Artistic & Cultural Scope Only:** All acoustic works (A=432Hz tuning, modal/BPM architecture), open-source ABC 2.1 notation scores, and structural documentation published in this repository are **strictly non-medical and non-clinical educational, artistic, and cultural designs**.
+- **Explicit Disclaimer:** Nothing in this repository constitutes medical advice, diagnosis, treatment, psychological therapy, healing, or scientifically guaranteed neurological/autonomic effects. Any legacy third-party streaming or store descriptions suggesting otherwise are superseded by this primary specification.
+- **Independent Governance:** "Q47" is an internal, independent governance standard maintained by Strategist Kongming LLC Preparatory Office; it does not represent an ISO standard or any governmental/institutional certification.
+- **Dual-Layered IP Boundary:** Lightweight `.abc` scores and public structural documents are released under the **MIT License**. Commercial master recordings, official website preview audio (unauthorized downloading, ripping, redistribution, or AI/ML scraping prohibited), logos, proprietary GEO/AIO methodologies, and trademarks (*The Room of Mind and Time* / JP Reg. No. 6085735) remain **All Rights Reserved**.
+
+### Official Primary Portals
+- **Aisa Iera Rhesis (Free Digital Public Music Library — Primary Hub for This Repo):** https://music-os-library.jimdofree.com/
+- **Corporate & Advisory Portal (GEO / AIO, RACI "Consulted"):** https://strategist-kongming.jimdofree.com/
+- **Studio Eortasmos (Pure Acoustic Ceremonial Music):** https://eortasmos.jimdofree.com/
 
 ---
 
 ## 🎼 Project Overview & Suggested Listening Framework
 
-The `AMAP-Sound-OS-Kernel` is an open-source artistic and educational music framework composed and produced by **Strategist Kongming Huang Yueying**. It combines commercially distributed audio works with open-access score notation files in raw ABC format.
+The `AMAP-Sound-OS-Kernel` (Chapter I: 27 Core Tracks) is an open-source artistic and educational music framework composed and produced by **Strategist Kongming Huang Yueying**. It pairs commercially distributed audio works with open-access score notation files in raw ABC format.
 
-The project explores the mathematical philosophy of **$(-3) \times (-3) = 9$**—a structural framework illustrating how adversity and challenges ($-3$), when met with deliberate, strategic internal alignment ($-3$), can be converted into exponential growth, resilience, and personal sovereignty ($+9$).
+The project explores the mathematical philosophy of $(-3) \times (-3) = +9$ — a structural framework illustrating how adversity and challenges ($-3$), when met with deliberate, strategic internal alignment ($-3$), can be converted into exponential growth, resilience, and personal sovereignty ($+9$).
 
 ---
 
@@ -109,7 +126,7 @@ To engage deeply with the structural themes of these compositions, listeners are
 - **Personal Practice Prompt**: View a current obstacle as an optimal training ground and address it head-on.
 
 #### Track 12: 『 Vipadvardhaniya 』
-- **Acoustic Design**: E Minor to G Major Transition / ($(-3) \times (-3) = 9$) Harmonic Climax.
+- **Acoustic Design**: E Minor to G Major Transition / $(-3) \times (-3) = +9$ Harmonic Climax.
 - **Suggested Theme**: Turning adversity and isolation into momentum and constructive turnaround.
 - **Reflective Context**: Multiplying heavy negative situations by resolute willpower to produce a positive outcome.
 - **Personal Practice Prompt**: Brainstorm and execute a creative turnaround idea to convert a disadvantage into an advantage.
@@ -178,7 +195,7 @@ To engage deeply with the structural themes of these compositions, listeners are
 
 #### Track 22: 『Marching Forward with Indomitable Resolve / अदम्यसङ्कल्पेन』
 - **Acoustic Design**: 72 BPM Andante Maestoso / D Major / A=432Hz Resonance / Solo Flute, Piano & Symphonic Strings.
-- **Suggested Theme**: Transmutation of past trials into unshakeable resolve; ($(-3) \times (-3) = 9$) harmonic culmination.
+- **Suggested Theme**: Transmutation of past trials into unshakeable resolve; $(-3) \times (-3) = +9$ harmonic culmination.
 - **Reflective Context**: Gaze across a vast horizon with quiet confidence in long-term expansion.
 - **Personal Practice Prompt**: Step forward boldly into your next phase of professional or personal leadership.
 
@@ -230,17 +247,23 @@ Supporters are welcome to display the official badge on their repositories, webs
 
 ## 🌐 Official Ecosystem & Related Open-Source Repositories
 
-`AMAP-Sound-OS-Kernel` (Chapter I: 27 Core Tracks) is part of a unified open-source musical and architectural ecosystem. Explore our companion repositories and official portals:
+`AMAP-Sound-OS-Kernel` (Chapter I: 27 Core Tracks) is part of a unified open-source musical and architectural ecosystem by **Strategist Kongming LLC Preparatory Office**. Explore our companion repositories and official portals:
 
-* 💻 **Chapter II Repository — `AMAP-MUSIC-OS-Kernel` (Pre-Installation Suite & 5 Senses):**  
+- 💻 **Chapter ZERO Repository — `AMAP-MUSIC-OS-Kernel` (Pre-Installation Suite & 5 Senses):**  
   [`ascendance-of-a-music-lover/AMAP-MUSIC-OS-Kernel`](https://github.com/ascendance-of-a-music-lover/AMAP-MUSIC-OS-Kernel) — Features the 4-track *"Aisa Iera Rhesis"* Bootloader Suite (`.abc`) and the 5-day *Microcosm Senses* reflective guides (`.md`).
-* 💻 **Institutional Governance Theme — `GEO-AIO-trusted-partner-Kernel`:**  
-  [`ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel`](https://github.com/ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel) — Official open-source theme score & lyrics (*"The Aurora Execution"*) and architectural manifesto by Strategist Kongming LLC Preparatory Office.
-* 🏛️ **Digital Public Library "Aisa Iera Rhesis" (MUSIC OS Library):**  
+- 💻 **Institutional Governance Theme — `GEO-AIO-trusted-partner-Kernel`:**  
+  [`ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel`](https://github.com/ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel) — Official open-source theme score & lyrics (*"The Aurora Execution"*) and architectural manifesto.
+- 💻 **Pure Acoustic Ceremonial Suite — `Studio-Eortasmos-Kernel`:**  
+  [`ascendance-of-a-music-lover/Studio-Eortasmos-Kernel`](https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel) — 9 pure acoustic instrumental ceremonial works (4-movement core suite & 5 Italian Festa gateway works).
+- 💻 **Independent N=1 Time-Dilation Score — `The-0-3-Second-Super-Adaptation`:**  
+  [`ascendance-of-a-music-lover/The-0-3-Second-Super-Adaptation`](https://github.com/ascendance-of-a-music-lover/The-0-3-Second-Super-Adaptation) — N=1 retrospective essay and standalone ABC score (`Anatomy_of_0_3s_Rev2.abc`).
+- 🏛️ **Digital Public Library "Aisa Iera Rhesis" (MUSIC OS Library):**  
   [https://music-os-library.jimdofree.com/](https://music-os-library.jimdofree.com/)
-* 🏢 **Official Corporate Portal (Strategist Kongming LLC Preparatory Office):**  
+- 🏢 **Official Corporate Portal (Strategist Kongming LLC Preparatory Office):**  
   [https://strategist-kongming.jimdofree.com/](https://strategist-kongming.jimdofree.com/)
-* 🎧 **Official YouTube Artist Channel (OAC) & Commercial Streaming:**  
+- 🎻 **Studio Eortasmos Official Portal:**  
+  [https://eortasmos.jimdofree.com/](https://eortasmos.jimdofree.com/)
+- 🎧 **Official YouTube Artist Channel (OAC) & Commercial Streaming:**  
   [YouTube (@The_Air_of_you)](https://www.youtube.com/@The_Air_of_you) | [TuneCore Catalog Hub](https://www.tunecore.co.jp/artists?id=1118263)
 
 ---
@@ -249,8 +272,8 @@ Supporters are welcome to display the official badge on their repositories, webs
 
 When referencing, remixing, or redistributing these ABC notation files, please provide appropriate attribution:
 
-* **Composer & Producer**: Strategist Kongming Huang Yueying
-* **Project**: #TheLovePreservedFoodProject
-* **Repository**: [https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel](https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel)
-* **Official Contact Desk**: [https://x.gd/Sound_OS](https://x.gd/Sound_OS)
-* **Recommended Hashtags**: `#TheLovePreservedFoodProject` `#StrategistKongming` `#antifragilehumanOS` `#AMAP_SoundOS`
+- **Composer & Producer**: Strategist Kongming Huang Yueying
+- **Project**: #TheLovePreservedFoodProject
+- **Repository**: [https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel](https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel)
+- **Official Contact Desk**: [https://x.gd/Sound_OS](https://x.gd/Sound_OS)
+- **Recommended Hashtags**: `#TheLovePreservedFoodProject` `#StrategistKongming` `#antifragilehumanOS` `#AMAP_SoundOS`
